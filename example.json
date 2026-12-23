@@ -1,0 +1,36 @@
+{
+  "name": "Sample Applicant",
+  "headline": "Quick Commerce & Order Fulfillment",
+  "city": "Dubai, UAE",
+  "email": "applicant@example.com",
+  "phone": "",
+  "linkedin": "",
+  "summary": "I receive grocery deliveries, check expiry dates and prepare online orders for dispatch. I keep a clear record of stock discrepancies for the incoming shift.",
+  "experience": [
+    {
+      "title": "Store Associate",
+      "employer": "Example Grocery",
+      "location": "Dubai, UAE",
+      "dates": "Mar 2024 - Present",
+      "bullets": [
+        "Check inbound deliveries against purchase orders and report damaged products before putaway.",
+        "Compare cycle counts with inventory records and report differences for review.",
+        "Pick and pack customer orders and check item quantities before dispatch."
+      ]
+    }
+  ],
+  "project": {},
+  "skills": [
+    "Inventory control",
+    "Order fulfillment",
+    "Microsoft Excel"
+  ],
+  "education": [
+    {
+      "title": "Diploma in Business",
+      "institution": "Example College",
+      "dates": "May 2023"
+    }
+  ],
+  "languages": "English"
+}

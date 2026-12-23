@@ -1,0 +1,18 @@
+# Personal data and all generated files stay on this computer.
+/private/
+/build/
+/cv.md
+*.pdf
+*.docx
+*.bak
+*.txt
+!requirements.txt
+*.json
+!example.json
+.vscode/
+.env*
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
